@@ -2,5 +2,5 @@
 
 - [伺かプレゼンメーカー](伺かプレゼンメーカー)
 - SSML(さくらスクリプトMarkupLanguage)
-- [Lunalis](https://lunalis.net/)のゴースト保存先を個人のGoogle Driveとかにしたやつ
+- [Lunalisの個人ストレージ拡張](Lunalisの個人ストレージ拡張)
 - [コミュニケート機能の通知サービス拡張](コミュニケート機能の通知サービス拡張)
